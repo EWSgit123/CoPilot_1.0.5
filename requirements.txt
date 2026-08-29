@@ -1,0 +1,8 @@
+streamlit
+pandas
+openpyxl
+google-genai
+python-dotenv
+gspread
+google-auth
+google-analytics-data
